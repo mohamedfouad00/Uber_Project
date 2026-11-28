@@ -148,7 +148,7 @@ This project transforms raw booking data into an executive-ready decision framew
 ---
 
 ### 2. Financial Report
-![Financial Report](Dashboards/Ride_Performance.png)
+![Financial Report](Dashboards/Financial_Report.png)
 
 **Purpose:** Monitor booking value against quarterly targets
 **Key Metrics:** Total Booking Value, Leading Type/Payment, Revenue by Month, Revenue by Location, Booking Type & Payment Method donuts
@@ -196,7 +196,7 @@ This project transforms raw booking data into an executive-ready decision framew
 ---
 
 ### 8. Executive PDF Report
-![Executive Report](Uber_Executive_Performance_Report.pdf)
+📄 **[Uber Executive Performance Report (PDF)](Uber_Executive_Performance_Report.pdf)**
 
 **Purpose:** Consolidated, brand-styled report for leadership review
 **Contents:** Executive summary, operations, revenue, geography, trends, and a prioritized action plan
@@ -635,7 +635,7 @@ Uber-Ride-Hailing-Analytics/
 
 - [Power BI Live Reports](https://app.powerbi.com/view?r=eyJrIjoiZThhMTEyYWItOGI4Yy00MjU2LThhMTMtNmJmYzg3NWIwODQ1IiwidCI6ImMzMGI1NDRmLWJhMTgtNGUyYy04YjllLTdmYWU5ZmU5NWUzYSJ9&pageName=15120c2e66ceb9125b74)
 - [Star Schema Design — Wikipedia](https://en.wikipedia.org/wiki/Star_schema)
-- [Uber Ride-Hailing Performance Report (Executive PDF)](Reports/Uber_Executive_Performance_Report.pdf)
+- [Uber Ride-Hailing Performance Report (Executive PDF)](Uber_Executive_Performance_Report.pdf)
 
 ---
 
